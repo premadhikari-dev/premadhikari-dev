@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Prem Adhikari</h1>
+<h1 align="center">Hi, I'm Prem Adhikari</h1>
 <h3 align="center">SEO Trainee & Web Developer · Kathmandu, Nepal</h3>
 
 - 🔭 I’m currently working on [PlayLog, a social game tracker](https://github.com/premadhikari-dev/PlayLog)
