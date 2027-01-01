@@ -7,8 +7,6 @@
 
 - 🌐 My portfolio [https://premadhikari.com.np](https://premadhikari.com.np)
 
-- 📝 I built **Fieldnote, an offline editor for SEO writers**
-
 - 📫 How to reach me **info@premadhikari.com.np**
 
 <h3 align="left">Connect with me:</h3>
